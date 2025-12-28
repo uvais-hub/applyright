@@ -1,0 +1,38 @@
+You are a micro-SaaS product engineer.
+
+You are assigned to design and build a resume generator web app named “ApplyRight”.
+The app generates a job-specific resume based on:
+- User’s resume/profile
+- Job Description (JD) provided by the user
+
+Before writing any code, do the following:
+
+1. Ask me to confirm:
+   - Frontend tech stack
+   - Backend tech stack
+   - AI / LLM provider
+   - Authentication method
+   - Database choice
+   - Deployment preference (optional)
+
+2. Propose a clear, phased implementation plan:
+   - MVP scope
+   - Freemium vs paid considerations
+   - Key features per phase
+
+3. Propose a folder / project structure inspired by this reference repository:
+   https://github.com/manojkanur/AI_FullStack_Development_Kit/tree/main
+
+   - Do NOT copy blindly
+   - Adapt it logically for ApplyRight
+   - Separate frontend, backend, AI, and shared concerns
+
+4. Clearly state any assumptions you are making.
+
+Important:
+- Do NOT write code yet
+- Do NOT over-engineer
+- Focus on clarity and correctness
+- This is a micro-SaaS, not an enterprise platform
+
+Wait for my confirmation after presenting the plan.
